@@ -1,0 +1,11 @@
+{
+    "manifest_version": 3,
+    "name": "Mindful Mornings",
+    "version": "1.0",
+    "description": "A 5-minute morning digest as a clean Chrome popup.",
+    "permissions": ["storage"],
+    "background": { "service_worker": "background.js" },
+    "action": { "default_popup": "index.html", "default_title": "Mindful Mornings" },
+    "icons": { "128": "icon.png" }
+  }
+  
